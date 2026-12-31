@@ -123,6 +123,12 @@ An easy-to-read implementation of [DeblurGAN](https://arxiv.org/pdf/1711.07064.p
 }
 ```
 
+## Pretrained weights
+
+Download `pretrained_weights.zip` from [OneDrive](https://1drv.ms/f/c/e180bd5b5c33fc7c/IgDY71iNyvJkQYGITuXRY8kwAdQrbJpMO1qzQ5gXfyehCRI) and extract it in the repository root.
+
+Both `pretrained_weights/GAN/` and `pretrained_weights/WGAN_GP/` contain `checkpoint-epoch300.pth` and the corresponding `config.json`. Pass the desired checkpoint path to `--resume`.
+
 ## How to run
 * **Train**
  ```
@@ -152,8 +158,7 @@ An easy-to-read implementation of [DeblurGAN](https://arxiv.org/pdf/1711.07064.p
 ## Tips
 - If you want to use gan_loss instead of wgan_gp_loss, use_sigmoid must be set to true in generator.
 - Aligned dataset could boost the speed of data_loader a little bit. So run make_aligned_data.py to get aligned dataset before training.
-- Pretrained weights of both GAN and WGAN_GP are available.
-- **Download pretrained weights： https://drive.google.com/open?id=1w-u0r3hd3cfzSjFuvvuYAs9wA-E-B-11**
+
 
 ## Acknowledgements
 The organization of this project is based on [PyTorch Template Project](https://github.com/victoresque/pytorch-template)
